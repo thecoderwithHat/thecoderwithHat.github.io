@@ -1,56 +1,65 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "About Me"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
+Hi, I'm **Vaibhav Verma**, a B.Tech Computer Science (Data Science) student at Manipal University Jaipur. I am passionate about machine learning, large language models, distributed training, and building AI systems from first principles.
 
- You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
+I enjoy understanding how modern AI systems work under the hood — from implementing inference engines and training language models from scratch to building full-stack AI applications. You can find my work on [GitHub](https://github.com/thecoderwithHat), [LinkedIn](https://www.linkedin.com/in/vaibhavverma01/), and [alphaXiv](https://www.alphaxiv.org/@vaibhav-verma).
 
-A data-driven personal website
-======
-Like many other Jekyll-based GitHub Pages templates, Academic Pages makes you separate the website's content from its form. The content & metadata of your website are in structured Markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various Markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
+## Projects
 
-Many of the features of dynamic content management systems (like Wordpress) can be achieved in this fashion, using a fraction of the computational resources and with far less vulnerability to hacking and DDoSing. You can also modify the theme to your heart's content without touching the content of your site. If you get to a point where you've broken something in Jekyll/HTML/CSS beyond repair, your Markdown files describing your talks, publications, etc. are safe. You can rollback the changes or even delete the repository and start over - just be sure to save the Markdown files! You can also write scripts that process the structured data on the site, such as [this one](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb) that analyzes metadata in pages about talks to display [a map of every location you've given a talk](https://academicpages.github.io/talkmap.html).
+### MiniLM-30M-MHA — Language Model from Scratch
+Built a 29.89M-parameter decoder-only Transformer from scratch with Multi-Head Attention, RoPE, RMSNorm, QK-Norm, and SwiGLU. Trained it on two NVIDIA T4 GPUs using PyTorch DistributedDataParallel through a complete pipeline: custom Byte-Level BPE tokenizer, pre-training on TinyStories, supervised fine-tuning, DPO preference optimization, KV-cache inference, and INT8 quantization.
+- [Read the blog post](/posts/2026/12/minilm-30m-mha/)
 
-For those users that need more advanced functionality, the template also supports the following popular tools:
-- [MathJax](https://www.mathjax.org/) for mathematical equations
-- [Mermaid](https://mermaid.js.org/) for diagraming
-- [Plotly](https://plotly.com/javascript/) for plotting
+### ML Inference Engine
+Built a compact, embeddable inference engine to execute ONNX-style computational graphs using a graph-based runtime (nodes, operators, values) with dynamic tensor shapes. Added support for INT8 quantized and floating-point workloads, optimized with AVX2 SIMD kernels and OpenMP multithreading, and tested with GoogleTest.
+- [GitHub](https://github.com/thecoderwithHat/inference-engine)
 
-Getting started
-======
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this template](https://github.com/academicpages/academicpages.github.io) by clicking the "Use this template" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](https://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
+### Kaisen Assistant
+Architected and deployed a real-time sentiment analysis and automated trading platform using Llama 3 and Gemini 1.5 Flash, integrating Twitter/X data scraping, NLP pipelines, and context-aware analysis with LangChain and MoveAI Agent Kit.
+- [GitHub](https://github.com/KaisenAssistant/Kaisen-Assistant1) · [Live Demo](https://twitter-move.vercel.app/)
 
-Site-wide configuration
-------
-The main configuration file for the site is in the base directory in [_config.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_config.yml), which defines the content in the sidebars and other site-wide features. You will need to replace the default variables with ones about yourself and your site's github repository. The configuration file for the top menu is in [_data/navigation.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_data/navigation.yml). For example, if you don't have a portfolio or blog posts, you can remove those items from that navigation.yml file to remove them from the header. 
+### Manifold-Constrained Hyper-Connections (mHC) for Small Language Models
+Research project investigating mHC in the Qwen3-0.6B architecture to improve Indic multilingual translation under resource-constrained deployment. Modified the Transformer with four parallel residual streams, Sinkhorn-constrained residual mixing, and warm-start initialization, and built an end-to-end fine-tuning and evaluation pipeline.
+- [GitHub](https://github.com/Ch-Kumar-Kartik/mhc_based_qwen) · [Article](https://www.linkedin.com/pulse/adapting-mhc-small-on-device-indic-translation-model-what-verma-yhm7f/)
 
-Create content & metadata
-------
-For site content, there is one Markdown file for each type of content, which are stored in directories like _publications, _talks, _posts, _teaching, or _pages. For example, each talk is a Markdown file in the [_talks directory](https://github.com/academicpages/academicpages.github.io/tree/master/_talks). At the top of each Markdown file is structured data in YAML about the talk, which the theme will parse to do lots of cool stuff. The same structured data about a talk is used to generate the list of talks on the [Talks page](https://academicpages.github.io/talks), each [individual page](https://academicpages.github.io/talks/2012-03-01-talk-1) for specific talks, the talks section for the [CV page](https://academicpages.github.io/cv), and the [map of places you've given a talk](https://academicpages.github.io/talkmap.html) (if you run this [python file](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.py) or [Jupyter notebook](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb), which creates the HTML for the map based on the contents of the _talks directory).
+## Publications
 
-**Markdown generator**
+- **Multi-Scale Convolutional Neural Network for Fine-Grained Skin Tone Classification Using the Monk Skin Tone Scale** — *SCI 2026* · [Paper](https://drive.google.com/file/d/1-WYGMRdqNz3sUQtSTesvOXq--V3rqrtZ/view?usp=sharing)
+- **Delta Attention Residuals for Cross-Layer Information Flow in Indic Models** — *NeurIPS 2026* · [Paper (alphaXiv)](https://www.alphaxiv.org/pdf/2611.delta-attention-residuals-indic-models)
 
-The repository includes [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-) that converts a CSV containing structured data about talks or presentations into individual Markdown files that will be properly formatted for the Academic Pages template. The sample CSVs in that directory are the ones I used to create my own personal website at stuartgeiger.com. My usual workflow is that I keep a spreadsheet of my publications and talks, then run the code in these notebooks to generate the Markdown files, then commit and push them to the GitHub repository.
+## Education
 
-How to edit your site's GitHub repository
-------
-Many people use a git client to create files on their local computer and then push them to GitHub's servers. If you are not familiar with git, you can directly edit these configuration and Markdown files directly in the github.com interface. Navigate to a file (like [this one](https://github.com/academicpages/academicpages.github.io/blob/master/_talks/2012-03-01-talk-1.md) and click the pencil icon in the top right of the content preview (to the right of the "Raw | Blame | History" buttons). You can delete a file by clicking the trashcan icon to the right of the pencil icon. You can also create new files or upload files by navigating to a directory and clicking the "Create new file" or "Upload files" buttons. 
+- **Manipal University Jaipur** — B.Tech in Computer Science and Engineering (Data Science), 2023–2027
+- **St. Xavier's School, Nevta** — CBSE, 2020–2022
 
-Example: editing a Markdown file for a talk
-![Editing a Markdown file for a talk](/images/editing-talk.png)
+## Experience
 
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
+### Full Stack AI Engineering Intern — DataUrix Lab
+- Developed a Python-based RSS feed ingestion pipeline using REST APIs, NLP/sentiment analysis, MongoDB, and GCP to normalize external risk signals into client-specific feeds for automated risk assessment and scoring.
+- Engineered a Regulatory Intelligence Pipeline with jurisdiction-, industry-, and country-specific policy monitoring, mapping regulatory changes to contract attributes and generating automated risk-increasing and risk-reducing signals for contract risk assessment.
+
+### Software Development Intern — Software Development Centre, MUJ
+- Optimized report generation with advanced filtering and RBAC using Prisma ORM and MongoDB, reducing database load by 15%.
+- Integrated an internal mail service to automate report distribution across user-specific workflows.
+- Architected a full-stack ticketing platform with Next.js, Prisma, MongoDB, Redis caching, and WebSockets for real-time synchronization.
+- Developed a custom SLA engine with multi-tier prioritization (P0–P3) and automated escalation triggers, reducing internal system downtime by 70%.
+
+## Skills
+
+- **Languages:** Python, SQL, JavaScript, TypeScript, C++, C, Java
+- **ML & Data:** Pandas, NumPy, PyTorch, TensorFlow, Keras, Scikit-learn, LightGBM, XGBoost, CatBoost, Hugging Face Transformers, LangChain
+- **Databases:** MongoDB, Firebase, ChromaDB
+- **Frameworks & Libraries:** Node.js, Express.js, React.js, Flask, CMake, AVX2, OpenMP, GoogleTest
+- **Tools:** VS Code, Postman, Docker, Jupyter Notebook, Git, GitHub
+
+## Contact
+
+- **Email:** [vaibhav302026@gmail.com](mailto:vaibhav302026@gmail.com)
+- **Location:** Jaipur, Rajasthan, India
