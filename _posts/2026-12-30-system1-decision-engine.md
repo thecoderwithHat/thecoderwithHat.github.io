@@ -15,6 +15,8 @@ header:
 
 *How I built a compact bidirectional Transformer that scores choices in one pass, learns to abstain, calibrates its confidence, and can hand uncertain decisions to a slower System 2 model.*
 
+**Notebook:** [System 1 Decision Engine on Kaggle](https://www.kaggle.com/code/vaibsdev/sys1-11)
+
 ## The idea: not every language task needs a language generator
 
 The large language model is a second powerful general-purpose interface. Consider one support-routing framework. Still many production tasks do not actually need free-form text generation. Building on this observation, any user writes, "My replacement debit card still has not arrived." The framework may need to choose one intent from a fixed set of labels; it does not necessarily need to yield a paragraph, reason through a long sequence of tokens, and then pull a label from that paragraph, on the whole.
