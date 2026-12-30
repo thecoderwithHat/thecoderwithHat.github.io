@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I'm **Vaibhav Verma**, a B.Tech Computer Science (Data Science) student at Manipal University Jaipur. I am passionate about machine learning, large language models, distributed training, and building AI systems from first principles.
+Hi, I'm **Vaibhav Verma**. I am passionate about machine learning, large language models, distributed training, and building AI systems from first principles.
 
 I enjoy understanding how modern AI systems work under the hood — from implementing inference engines and training language models from scratch to building full-stack AI applications. You can find my work on [GitHub](https://github.com/thecoderwithHat), [LinkedIn](https://www.linkedin.com/in/vaibhavverma01/), and [alphaXiv](https://www.alphaxiv.org/@vaibhav-verma).
 
@@ -34,11 +34,6 @@ Research project investigating mHC in the Qwen3-0.6B architecture to improve Ind
 - **Multi-Scale Convolutional Neural Network for Fine-Grained Skin Tone Classification Using the Monk Skin Tone Scale** — *SCI 2026* · [Paper](https://drive.google.com/file/d/1-WYGMRdqNz3sUQtSTesvOXq--V3rqrtZ/view?usp=sharing)
 - **Delta Attention Residuals for Cross-Layer Information Flow in Indic Models** — *NeurIPS 2026* · [Paper (alphaXiv)](https://www.alphaxiv.org/pdf/2611.delta-attention-residuals-indic-models)
 
-## Education
-
-- **Manipal University Jaipur** — B.Tech in Computer Science and Engineering (Data Science), 2023–2027
-- **St. Xavier's School, Nevta** — CBSE, 2020–2022
-
 ## Experience
 
 ### Full Stack AI Engineering Intern — DataUrix Lab
@@ -62,4 +57,3 @@ Research project investigating mHC in the Qwen3-0.6B architecture to improve Ind
 ## Contact
 
 - **Email:** [vaibhav302026@gmail.com](mailto:vaibhav302026@gmail.com)
-- **Location:** Jaipur, Rajasthan, India
