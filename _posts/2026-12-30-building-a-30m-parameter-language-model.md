@@ -15,6 +15,8 @@ header:
 
 ### From a blank Transformer to a pre-trained, instruction-tuned, and preference-aligned language model using PyTorch DistributedDataParallel
 
+**Notebook:** [MiniLM-30M-MHA on Kaggle](https://www.kaggle.com/code/vaibsdev/mha-30m)
+
 Training a language model from scratch is often associated with massive GPU clusters, enormous datasets, and expensive compute infrastructure. However, building a small language model is an excellent way to understand how modern LLMs work internally, from tokenization and attention mechanisms to pre-training, supervised fine-tuning, and preference optimization.
 
 In this project, I built **MiniLM-30M-MHA**, a 29.89-million-parameter, decoder-only Transformer language model trained entirely from scratch on English storytelling data.
